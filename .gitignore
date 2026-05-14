@@ -1,0 +1,9 @@
+target/
+node_modules/
+*.class
+*.jar
+*.war
+.env
+.DS_Store
+frontend/dist/
+*.log
